@@ -1,0 +1,21 @@
+{
+  "disk_warning_percent": 80,
+  "disk_critical_percent": 90,
+  "ssh_timeout_seconds": 8,
+  "servers": [
+    {
+      "name": "web-server",
+      "host": "192.168.1.10",
+      "port": 22,
+      "username": "ubuntu",
+      "key_file": "/home/ubuntu/.ssh/devops-key.pem"
+    },
+    {
+      "name": "app-server",
+      "host": "192.168.1.11",
+      "port": 22,
+      "username": "ubuntu",
+      "key_file": "/home/ubuntu/.ssh/devops-key.pem"
+    }
+  ]
+}
